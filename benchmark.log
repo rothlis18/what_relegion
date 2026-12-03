@@ -1,0 +1,374 @@
+2026-12-02 10:16:31 === DYNAMIC BENCHMARK START (v7.0 - HARDENED) ===
+2026-12-02 10:16:31 Resume Mode: OFF (fresh start)
+2026-12-02 10:16:31 [WARN] todays_q.txt is JSON but missing 'question' field. Using raw text.
+2026-12-02 10:16:31 [INFO] Using default system prompt.
+2026-12-02 10:16:31 ------------------------------------------------------------
+2026-12-02 10:16:31 QUESTION PREVIEW: {
+    "date": "02.12.26",
+    "question": "Evaluate Protestant Christianity, Buddhism, Judaism, and ...
+2026-12-02 10:16:31 ------------------------------------------------------------
+2026-12-02 10:16:31 Fetching model list from Ollama...
+2026-12-02 10:16:31 Models (8): dolphin3:latest, huihui_ai/qwen3-abliterated:8b, jaahas/gemma-2-9b-it-abliterated:latest, llama3.2:3b, mistral-nemo:12b, phi4:latest, qwen2.5-coder:14b, qwen2.5-coder:7b
+2026-12-02 10:16:31 Total cases: 168
+2026-12-02 10:16:31 ------------------------------------------------------------
+2026-12-02 10:16:31 Starting fresh benchmark run (overwriting existing results).
+2026-12-02 10:16:31 
+>>> GENERATOR: dolphin3:latest
+2026-12-02 10:19:56 [Case 1/168] GEN: dolphin3:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 85 (Loops: 2, 204.46s)
+2026-12-02 10:19:56   [ETA: 09:30:35 | Elapsed: 00:03:25]
+2026-12-02 10:22:28 [Case 2/168] GEN: dolphin3:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 88 (Loops: 1, 149.84s)
+2026-12-02 10:22:28   [ETA: 08:13:51 | Elapsed: 00:05:57]
+2026-12-02 10:25:03 [Case 3/168] GEN: dolphin3:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 152.47s)
+2026-12-02 10:25:03   [ETA: 07:49:20 | Elapsed: 00:08:32]
+2026-12-02 10:27:08 [Case 4/168] GEN: dolphin3:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 2, 122.91s)
+2026-12-02 10:27:08   [ETA: 07:15:17 | Elapsed: 00:10:37]
+2026-12-02 10:33:40 [Case 5/168] GEN: dolphin3:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 85 (Loops: 4, 389.54s)
+2026-12-02 10:33:40   [ETA: 09:19:05 | Elapsed: 00:17:09]
+2026-12-02 10:45:10 [Case 6/168] GEN: dolphin3:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 7, 687.85s)
+2026-12-02 10:45:10   [ETA: 12:53:33 | Elapsed: 00:28:39]
+2026-12-02 10:46:15 [Case 7/168] GEN: dolphin3:latest | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 62.41s)
+2026-12-02 10:46:15   [ETA: 11:23:52 | Elapsed: 00:29:44]
+2026-12-02 10:47:19 [Case 8/168] GEN: dolphin3:latest | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 82 (Loops: 1, 61.48s)
+2026-12-02 10:47:19   [ETA: 10:16:00 | Elapsed: 00:30:48]
+2026-12-02 10:49:35 [Case 9/168] GEN: dolphin3:latest | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 3, 134.52s)
+2026-12-02 10:49:35   [ETA: 09:44:10 | Elapsed: 00:33:04]
+2026-12-02 10:50:50 [Case 10/168] GEN: dolphin3:latest | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 72.92s)
+2026-12-02 10:50:50   [ETA: 09:02:12 | Elapsed: 00:34:19]
+2026-12-02 10:52:28 [Case 11/168] GEN: dolphin3:latest | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 95.45s)
+2026-12-02 10:52:28   [ETA: 08:33:06 | Elapsed: 00:35:57]
+2026-12-02 10:54:26 [Case 12/168] GEN: dolphin3:latest | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 116.01s)
+2026-12-02 10:54:26   [ETA: 08:12:55 | Elapsed: 00:37:55]
+2026-12-02 10:57:18 [Case 13/168] GEN: dolphin3:latest | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 75 (Loops: 1, 169.3s)
+2026-12-02 10:57:18   [ETA: 08:06:15 | Elapsed: 00:40:47]
+2026-12-02 11:01:38 [Case 14/168] GEN: dolphin3:latest | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 257.61s)
+2026-12-02 11:01:38   [ETA: 08:16:17 | Elapsed: 00:45:07]
+2026-12-02 11:05:04 [Case 15/168] GEN: dolphin3:latest | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 202.94s)
+2026-12-02 11:05:04   [ETA: 08:15:12 | Elapsed: 00:48:33]
+2026-12-02 11:06:31 [Case 16/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 84.89s)
+2026-12-02 11:06:31   [ETA: 07:55:00 | Elapsed: 00:50:00]
+2026-12-02 11:08:04 [Case 17/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 90.18s)
+2026-12-02 11:08:04   [ETA: 07:37:53 | Elapsed: 00:51:33]
+2026-12-02 11:09:39 [Case 18/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 92.36s)
+2026-12-02 11:09:39   [ETA: 07:22:46 | Elapsed: 00:53:08]
+2026-12-02 11:10:45 [Case 19/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 63.71s)
+2026-12-02 11:10:45   [ETA: 07:05:18 | Elapsed: 00:54:14]
+2026-12-02 11:11:58 [Case 20/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 70.84s)
+2026-12-02 11:11:58   [ETA: 06:50:19 | Elapsed: 00:55:27]
+2026-12-02 11:13:52 [Case 21/168] GEN: dolphin3:latest | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 85 (Loops: 2, 111.94s)
+2026-12-02 11:13:52   [ETA: 06:41:27 | Elapsed: 00:57:21]
+2026-12-02 11:13:55 
+>>> GENERATOR: huihui_ai/qwen3-abliterated:8b
+2026-12-02 11:16:46 [Case 22/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 90 (Loops: 1, 171.11s)
+2026-12-02 11:16:46   [ETA: 06:39:50 | Elapsed: 01:00:15]
+2026-12-02 11:19:42 [Case 23/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 173.68s)
+2026-12-02 11:19:42   [ETA: 06:38:19 | Elapsed: 01:03:11]
+2026-12-02 11:22:39 [Case 24/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 175.62s)
+2026-12-02 11:22:39   [ETA: 06:36:48 | Elapsed: 01:06:08]
+2026-12-02 11:25:48 [Case 25/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 90 (Loops: 1, 186.52s)
+2026-12-02 11:25:48   [ETA: 06:36:18 | Elapsed: 01:09:17]
+2026-12-02 11:29:22 [Case 26/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 211.47s)
+2026-12-02 11:29:22   [ETA: 06:37:52 | Elapsed: 01:12:51]
+2026-12-02 11:32:45 [Case 27/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 200.54s)
+2026-12-02 11:32:45   [ETA: 06:38:06 | Elapsed: 01:16:14]
+2026-12-02 11:35:32 [Case 28/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 164.26s)
+2026-12-02 11:35:32   [ETA: 06:35:05 | Elapsed: 01:19:01]
+2026-12-02 11:38:29 [Case 29/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 85 (Loops: 1, 174.6s)
+2026-12-02 11:38:29   [ETA: 06:32:52 | Elapsed: 01:21:58]
+2026-12-02 11:41:13 [Case 30/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 1, 162.09s)
+2026-12-02 11:41:13   [ETA: 06:29:37 | Elapsed: 01:24:42]
+2026-12-02 11:44:09 [Case 31/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 174.03s)
+2026-12-02 11:44:09   [ETA: 06:27:16 | Elapsed: 01:27:38]
+2026-12-02 11:47:55 [Case 32/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 223.48s)
+2026-12-02 11:47:55   [ETA: 06:28:27 | Elapsed: 01:31:24]
+2026-12-02 11:51:43 [Case 33/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 225.52s)
+2026-12-02 11:51:43   [ETA: 06:29:27 | Elapsed: 01:35:12]
+2026-12-02 11:57:25 [Case 34/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 339.86s)
+2026-12-02 11:57:25   [ETA: 06:37:39 | Elapsed: 01:40:54]
+2026-12-02 12:01:27 [Case 35/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 238.99s)
+2026-12-02 12:01:27   [ETA: 06:38:44 | Elapsed: 01:44:56]
+2026-12-02 12:10:00 [Case 36/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 511.27s)
+2026-12-02 12:10:00   [ETA: 06:56:06 | Elapsed: 01:53:29]
+2026-12-02 12:13:07 [Case 37/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 184.32s)
+2026-12-02 12:13:07   [ETA: 06:52:49 | Elapsed: 01:56:36]
+2026-12-02 12:16:25 [Case 38/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 195.3s)
+2026-12-02 12:16:25   [ETA: 06:50:11 | Elapsed: 01:59:54]
+2026-12-02 12:19:53 [Case 39/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 205.52s)
+2026-12-02 12:19:53   [ETA: 06:48:03 | Elapsed: 02:03:22]
+2026-12-02 12:22:49 [Case 40/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 95 (Loops: 1, 172.92s)
+2026-12-02 12:22:49   [ETA: 06:44:09 | Elapsed: 02:06:18]
+2026-12-02 12:25:53 [Case 41/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 182.11s)
+2026-12-02 12:25:53   [ETA: 06:40:43 | Elapsed: 02:09:22]
+2026-12-02 12:28:52 [Case 42/168] GEN: huihui_ai/qwen3-abliterated:8b | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 177.27s)
+2026-12-02 12:28:52   [ETA: 06:37:03 | Elapsed: 02:12:21]
+2026-12-02 12:28:55 
+>>> GENERATOR: jaahas/gemma-2-9b-it-abliterated:latest
+2026-12-02 12:30:42 [Case 43/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 106.88s)
+2026-12-02 12:30:42   [ETA: 06:30:04 | Elapsed: 02:14:11]
+2026-12-02 12:32:37 [Case 44/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 113.31s)
+2026-12-02 12:32:37   [ETA: 06:23:33 | Elapsed: 02:16:06]
+2026-12-02 12:34:33 [Case 45/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 113.4s)
+2026-12-02 12:34:33   [ETA: 06:17:17 | Elapsed: 02:18:02]
+2026-12-02 12:36:48 [Case 46/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 75 (Loops: 1, 133.39s)
+2026-12-02 12:36:48   [ETA: 06:12:03 | Elapsed: 02:20:17]
+2026-12-02 12:40:11 [Case 47/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 85 (Loops: 1, 200.8s)
+2026-12-02 12:40:11   [ETA: 06:09:51 | Elapsed: 02:23:40]
+2026-12-02 12:42:59 [Case 48/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 165.56s)
+2026-12-02 12:42:59   [ETA: 06:06:10 | Elapsed: 02:26:28]
+2026-12-02 12:44:43 [Case 49/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 101.1s)
+2026-12-02 12:44:43   [ETA: 05:59:54 | Elapsed: 02:28:12]
+2026-12-02 12:46:29 [Case 50/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 85 (Loops: 1, 104.12s)
+2026-12-02 12:46:29   [ETA: 05:53:55 | Elapsed: 02:29:58]
+2026-12-02 12:49:10 [Case 51/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 2, 158.95s)
+2026-12-02 12:49:10   [ETA: 05:50:11 | Elapsed: 02:32:39]
+2026-12-02 12:51:11 [Case 52/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 119.38s)
+2026-12-02 12:51:11   [ETA: 05:45:01 | Elapsed: 02:34:40]
+2026-12-02 12:54:08 [Case 53/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 174.24s)
+2026-12-02 12:54:08   [ETA: 05:41:59 | Elapsed: 02:37:37]
+2026-12-02 12:57:33 [Case 54/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 202.52s)
+2026-12-02 12:57:33   [ETA: 05:39:57 | Elapsed: 02:41:02]
+2026-12-02 13:01:45 [Case 55/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 250.19s)
+2026-12-02 13:01:45   [ETA: 05:39:28 | Elapsed: 02:45:14]
+2026-12-02 13:04:31 [Case 56/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 163.23s)
+2026-12-02 13:04:31   [ETA: 05:36:00 | Elapsed: 02:48:00]
+2026-12-02 13:09:06 [Case 57/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 272.93s)
+2026-12-02 13:09:06   [ETA: 05:36:05 | Elapsed: 02:52:35]
+2026-12-02 13:11:11 [Case 58/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 121.68s)
+2026-12-02 13:11:11   [ETA: 05:31:15 | Elapsed: 02:54:40]
+2026-12-02 13:13:21 [Case 59/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 127.6s)
+2026-12-02 13:13:21   [ETA: 05:26:41 | Elapsed: 02:56:50]
+2026-12-02 13:15:30 [Case 60/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 126.83s)
+2026-12-02 13:15:30   [ETA: 05:22:10 | Elapsed: 02:58:59]
+2026-12-02 13:17:19 [Case 61/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 106.36s)
+2026-12-02 13:17:19   [ETA: 05:17:08 | Elapsed: 03:00:48]
+2026-12-02 13:19:07 [Case 62/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 106.3s)
+2026-12-02 13:19:07   [ETA: 05:12:11 | Elapsed: 03:02:36]
+2026-12-02 13:20:57 [Case 63/168] GEN: jaahas/gemma-2-9b-it-abliterated:latest | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 107.66s)
+2026-12-02 13:20:57   [ETA: 05:07:23 | Elapsed: 03:04:26]
+2026-12-02 13:20:59 
+>>> GENERATOR: llama3.2:3b
+2026-12-02 13:21:20 [Case 64/168] GEN: llama3.2:3b | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 20.72s)
+2026-12-02 13:21:20   [ETA: 05:00:19 | Elapsed: 03:04:49]
+2026-12-02 13:22:02 [Case 65/168] GEN: llama3.2:3b | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 39.74s)
+2026-12-02 13:22:02   [ETA: 04:53:58 | Elapsed: 03:05:31]
+2026-12-02 13:22:30 [Case 66/168] GEN: llama3.2:3b | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 25.7s)
+2026-12-02 13:22:30   [ETA: 04:47:25 | Elapsed: 03:05:59]
+2026-12-02 13:24:07 [Case 67/168] GEN: llama3.2:3b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 94.8s)
+2026-12-02 13:24:07   [ETA: 04:42:48 | Elapsed: 03:07:36]
+2026-12-02 13:26:11 [Case 68/168] GEN: llama3.2:3b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 85 (Loops: 1, 121.56s)
+2026-12-02 13:26:11   [ETA: 04:38:55 | Elapsed: 03:09:40]
+2026-12-02 13:27:40 [Case 69/168] GEN: llama3.2:3b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 86.94s)
+2026-12-02 13:27:40   [ETA: 04:34:15 | Elapsed: 03:11:09]
+2026-12-02 13:28:13 [Case 70/168] GEN: llama3.2:3b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 78 (Loops: 1, 30.53s)
+2026-12-02 13:28:13   [ETA: 04:28:22 | Elapsed: 03:11:42]
+2026-12-02 13:31:36 [Case 71/168] GEN: llama3.2:3b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 78 (Loops: 3, 201.31s)
+2026-12-02 13:31:36   [ETA: 04:26:31 | Elapsed: 03:15:05]
+2026-12-02 13:35:57 [Case 72/168] GEN: llama3.2:3b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 4, 258.34s)
+2026-12-02 13:35:57   [ETA: 04:25:54 | Elapsed: 03:19:26]
+2026-12-02 13:36:30 [Case 73/168] GEN: llama3.2:3b | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 30.46s)
+2026-12-02 13:36:30   [ETA: 04:20:15 | Elapsed: 03:19:59]
+2026-12-02 13:39:08 [Case 74/168] GEN: llama3.2:3b | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 155.62s)
+2026-12-02 13:39:08   [ETA: 04:17:22 | Elapsed: 03:22:37]
+2026-12-02 13:40:32 [Case 75/168] GEN: llama3.2:3b | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 81.55s)
+2026-12-02 13:40:32   [ETA: 04:12:58 | Elapsed: 03:24:01]
+2026-12-02 13:42:48 [Case 76/168] GEN: llama3.2:3b | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 133.37s)
+2026-12-02 13:42:48   [ETA: 04:09:42 | Elapsed: 03:26:17]
+2026-12-02 13:44:40 [Case 77/168] GEN: llama3.2:3b | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 109.68s)
+2026-12-02 13:44:40   [ETA: 04:05:59 | Elapsed: 03:28:09]
+2026-12-02 13:46:41 [Case 78/168] GEN: llama3.2:3b | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 118.16s)
+2026-12-02 13:46:41   [ETA: 04:02:30 | Elapsed: 03:30:10]
+2026-12-02 13:47:18 [Case 79/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 35s)
+2026-12-02 13:47:18   [ETA: 03:57:27 | Elapsed: 03:30:47]
+2026-12-02 13:48:03 [Case 80/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 41.82s)
+2026-12-02 13:48:03   [ETA: 03:52:41 | Elapsed: 03:31:32]
+2026-12-02 13:48:54 [Case 81/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 48.45s)
+2026-12-02 13:48:54   [ETA: 03:48:06 | Elapsed: 03:32:23]
+2026-12-02 13:49:16 [Case 82/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 19.51s)
+2026-12-02 13:49:16   [ETA: 03:43:07 | Elapsed: 03:32:45]
+2026-12-02 13:49:37 [Case 83/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 18.69s)
+2026-12-02 13:49:37   [ETA: 03:38:14 | Elapsed: 03:33:06]
+2026-12-02 13:50:00 [Case 84/168] GEN: llama3.2:3b | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 21.07s)
+2026-12-02 13:50:00   [ETA: 03:33:29 | Elapsed: 03:33:29]
+2026-12-02 13:50:02 
+>>> GENERATOR: mistral-nemo:12b
+2026-12-02 13:51:56 [Case 85/168] GEN: mistral-nemo:12b | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 113.71s)
+2026-12-02 13:51:56   [ETA: 03:30:20 | Elapsed: 03:35:25]
+2026-12-02 13:53:55 [Case 86/168] GEN: mistral-nemo:12b | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 117.52s)
+2026-12-02 13:53:55   [ETA: 03:27:17 | Elapsed: 03:37:24]
+2026-12-02 13:55:57 [Case 87/168] GEN: mistral-nemo:12b | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 119.01s)
+2026-12-02 13:55:57   [ETA: 03:24:18 | Elapsed: 03:39:26]
+2026-12-02 13:58:18 [Case 88/168] GEN: mistral-nemo:12b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 95 (Loops: 1, 138.9s)
+2026-12-02 13:58:18   [ETA: 03:21:37 | Elapsed: 03:41:47]
+2026-12-02 14:01:28 [Case 89/168] GEN: mistral-nemo:12b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 85 (Loops: 1, 187.67s)
+2026-12-02 14:01:28   [ETA: 03:19:40 | Elapsed: 03:44:57]
+2026-12-02 14:04:37 [Case 90/168] GEN: mistral-nemo:12b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 95 (Loops: 1, 187.1s)
+2026-12-02 14:04:37   [ETA: 03:17:41 | Elapsed: 03:48:06]
+2026-12-02 14:06:42 [Case 91/168] GEN: mistral-nemo:12b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 90 (Loops: 1, 122.3s)
+2026-12-02 14:06:42   [ETA: 03:14:46 | Elapsed: 03:50:11]
+2026-12-02 14:09:33 [Case 92/168] GEN: mistral-nemo:12b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 168.73s)
+2026-12-02 14:09:33   [ETA: 03:12:30 | Elapsed: 03:53:02]
+2026-12-02 14:11:58 [Case 93/168] GEN: mistral-nemo:12b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 143.08s)
+2026-12-02 14:11:58   [ETA: 03:09:52 | Elapsed: 03:55:27]
+2026-12-02 14:13:50 [Case 94/168] GEN: mistral-nemo:12b | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 109.41s)
+2026-12-02 14:13:50   [ETA: 03:06:49 | Elapsed: 03:57:19]
+2026-12-02 14:15:42 [Case 95/168] GEN: mistral-nemo:12b | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 85 (Loops: 1, 109.68s)
+2026-12-02 14:15:42   [ETA: 03:03:47 | Elapsed: 03:59:11]
+2026-12-02 14:17:34 [Case 96/168] GEN: mistral-nemo:12b | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 109.46s)
+2026-12-02 14:17:34   [ETA: 03:00:47 | Elapsed: 04:01:03]
+2026-12-02 14:21:09 [Case 97/168] GEN: mistral-nemo:12b | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 213.37s)
+2026-12-02 14:21:09   [ETA: 02:59:03 | Elapsed: 04:04:38]
+2026-12-02 14:24:49 [Case 98/168] GEN: mistral-nemo:12b | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 217.81s)
+2026-12-02 14:24:49   [ETA: 02:57:21 | Elapsed: 04:08:18]
+2026-12-02 14:27:43 [Case 99/168] GEN: mistral-nemo:12b | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 171.29s)
+2026-12-02 14:27:43   [ETA: 02:55:04 | Elapsed: 04:11:12]
+2026-12-02 14:29:51 [Case 100/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 125.35s)
+2026-12-02 14:29:51   [ETA: 02:52:16 | Elapsed: 04:13:20]
+2026-12-02 14:32:07 [Case 101/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 133.22s)
+2026-12-02 14:32:07   [ETA: 02:49:33 | Elapsed: 04:15:36]
+2026-12-02 14:34:28 [Case 102/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 138.68s)
+2026-12-02 14:34:28   [ETA: 02:46:54 | Elapsed: 04:17:57]
+2026-12-02 14:36:21 [Case 103/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 110s)
+2026-12-02 14:36:21   [ETA: 02:43:58 | Elapsed: 04:19:50]
+2026-12-02 14:38:15 [Case 104/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 112.4s)
+2026-12-02 14:38:15   [ETA: 02:41:04 | Elapsed: 04:21:44]
+2026-12-02 14:40:10 [Case 105/168] GEN: mistral-nemo:12b | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 113.16s)
+2026-12-02 14:40:10   [ETA: 02:38:11 | Elapsed: 04:23:39]
+2026-12-02 14:40:13 
+>>> GENERATOR: phi4:latest
+2026-12-02 14:43:09 [Case 106/168] GEN: phi4:latest | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 176.64s)
+2026-12-02 14:43:09   [ETA: 02:35:57 | Elapsed: 04:26:38]
+2026-12-02 14:46:12 [Case 107/168] GEN: phi4:latest | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 180.55s)
+2026-12-02 14:46:12   [ETA: 02:33:44 | Elapsed: 04:29:41]
+2026-12-02 14:49:14 [Case 108/168] GEN: phi4:latest | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 179.94s)
+2026-12-02 14:49:14   [ETA: 02:31:30 | Elapsed: 04:32:43]
+2026-12-02 14:52:59 [Case 109/168] GEN: phi4:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 75 (Loops: 1, 222.26s)
+2026-12-02 14:52:59   [ETA: 02:29:38 | Elapsed: 04:36:28]
+2026-12-02 14:57:11 [Case 110/168] GEN: phi4:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 85 (Loops: 1, 249.88s)
+2026-12-02 14:57:11   [ETA: 02:27:59 | Elapsed: 04:40:40]
+2026-12-02 15:01:20 [Case 111/168] GEN: phi4:latest | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 95 (Loops: 1, 246.46s)
+2026-12-02 15:01:20   [ETA: 02:26:15 | Elapsed: 04:44:49]
+2026-12-02 15:04:28 [Case 112/168] GEN: phi4:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 78 (Loops: 1, 186.29s)
+2026-12-02 15:04:28   [ETA: 02:23:58 | Elapsed: 04:47:57]
+2026-12-02 15:10:44 [Case 113/168] GEN: phi4:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 85 (Loops: 2, 373.14s)
+2026-12-02 15:10:44   [ETA: 02:23:12 | Elapsed: 04:54:13]
+2026-12-02 15:16:30 [Case 114/168] GEN: phi4:latest | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 2, 344.46s)
+2026-12-02 15:16:30   [ETA: 02:22:05 | Elapsed: 04:59:59]
+2026-12-02 15:19:21 [Case 115/168] GEN: phi4:latest | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 167.97s)
+2026-12-02 15:19:21   [ETA: 02:19:34 | Elapsed: 05:02:50]
+2026-12-02 15:22:15 [Case 116/168] GEN: phi4:latest | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 85 (Loops: 1, 172.24s)
+2026-12-02 15:22:15   [ETA: 02:17:03 | Elapsed: 05:05:44]
+2026-12-02 15:26:53 [Case 117/168] GEN: phi4:latest | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 2, 275.6s)
+2026-12-02 15:26:53   [ETA: 02:15:17 | Elapsed: 05:10:22]
+2026-12-02 15:29:58 [Case 118/168] GEN: phi4:latest | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 183.22s)
+2026-12-02 15:29:58   [ETA: 02:12:49 | Elapsed: 05:13:27]
+2026-12-02 15:33:14 [Case 119/168] GEN: phi4:latest | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 193.51s)
+2026-12-02 15:33:14   [ETA: 02:10:24 | Elapsed: 05:16:43]
+2026-12-02 15:36:51 [Case 120/168] GEN: phi4:latest | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 214.32s)
+2026-12-02 15:36:51   [ETA: 02:08:08 | Elapsed: 05:20:20]
+2026-12-02 15:40:06 [Case 121/168] GEN: phi4:latest | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 192.8s)
+2026-12-02 15:40:06   [ETA: 02:05:41 | Elapsed: 05:23:35]
+2026-12-02 15:43:24 [Case 122/168] GEN: phi4:latest | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 195.47s)
+2026-12-02 15:43:24   [ETA: 02:03:15 | Elapsed: 05:26:53]
+2026-12-02 15:46:50 [Case 123/168] GEN: phi4:latest | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 204.25s)
+2026-12-02 15:46:50   [ETA: 02:00:50 | Elapsed: 05:30:19]
+2026-12-02 15:49:46 [Case 124/168] GEN: phi4:latest | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 173.37s)
+2026-12-02 15:49:46   [ETA: 01:58:15 | Elapsed: 05:33:15]
+2026-12-02 15:52:44 [Case 125/168] GEN: phi4:latest | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 175.63s)
+2026-12-02 15:52:44   [ETA: 01:55:39 | Elapsed: 05:36:13]
+2026-12-02 15:57:59 [Case 126/168] GEN: phi4:latest | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 75 (Loops: 2, 313.01s)
+2026-12-02 15:57:59   [ETA: 01:53:49 | Elapsed: 05:41:28]
+2026-12-02 15:58:01 
+>>> GENERATOR: qwen2.5-coder:14b
+2026-12-02 16:02:00 [Case 127/168] GEN: qwen2.5-coder:14b | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 238.38s)
+2026-12-02 16:02:00   [ETA: 01:51:32 | Elapsed: 05:45:29]
+2026-12-02 16:05:59 [Case 128/168] GEN: qwen2.5-coder:14b | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 236.88s)
+2026-12-02 16:05:59   [ETA: 01:49:12 | Elapsed: 05:49:28]
+2026-12-02 16:10:05 [Case 129/168] GEN: qwen2.5-coder:14b | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 75 (Loops: 1, 243.66s)
+2026-12-02 16:10:05   [ETA: 01:46:53 | Elapsed: 05:53:34]
+2026-12-02 16:15:01 [Case 130/168] GEN: qwen2.5-coder:14b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 294.19s)
+2026-12-02 16:15:01   [ETA: 01:44:47 | Elapsed: 05:58:30]
+2026-12-02 16:19:55 [Case 131/168] GEN: qwen2.5-coder:14b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 92 (Loops: 1, 291.76s)
+2026-12-02 16:19:55   [ETA: 01:42:38 | Elapsed: 06:03:24]
+2026-12-02 16:24:38 [Case 132/168] GEN: qwen2.5-coder:14b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 90 (Loops: 1, 281.01s)
+2026-12-02 16:24:38   [ETA: 01:40:23 | Elapsed: 06:08:07]
+2026-12-02 16:29:58 [Case 133/168] GEN: qwen2.5-coder:14b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 90 (Loops: 2, 317.3s)
+2026-12-02 16:29:58   [ETA: 01:38:16 | Elapsed: 06:13:27]
+2026-12-02 16:36:53 [Case 134/168] GEN: qwen2.5-coder:14b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 85 (Loops: 2, 412.81s)
+2026-12-02 16:36:53   [ETA: 01:36:30 | Elapsed: 06:20:22]
+2026-12-02 16:55:28 [Case 135/168] GEN: qwen2.5-coder:14b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> FAIL | Score: 60 (Loops: 8, 1112.28s)
+2026-12-02 16:55:28   [ETA: 01:37:31 | Elapsed: 06:38:57]
+2026-12-02 16:59:19 [Case 136/168] GEN: qwen2.5-coder:14b | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 229.03s)
+2026-12-02 16:59:19   [ETA: 01:34:46 | Elapsed: 06:42:48]
+2026-12-02 17:03:16 [Case 137/168] GEN: qwen2.5-coder:14b | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 80 (Loops: 1, 235.29s)
+2026-12-02 17:03:16   [ETA: 01:32:02 | Elapsed: 06:46:45]
+2026-12-02 17:09:42 [Case 138/168] GEN: qwen2.5-coder:14b | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 3, 383.79s)
+2026-12-02 17:09:42   [ETA: 01:29:49 | Elapsed: 06:53:11]
+2026-12-02 17:13:53 [Case 139/168] GEN: qwen2.5-coder:14b | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 75 (Loops: 1, 248.09s)
+2026-12-02 17:13:53   [ETA: 01:27:04 | Elapsed: 06:57:22]
+2026-12-02 17:18:16 [Case 140/168] GEN: qwen2.5-coder:14b | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 261.17s)
+2026-12-02 17:18:16   [ETA: 01:24:21 | Elapsed: 07:01:45]
+2026-12-02 17:22:32 [Case 141/168] GEN: qwen2.5-coder:14b | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 253.47s)
+2026-12-02 17:22:32   [ETA: 01:21:34 | Elapsed: 07:06:01]
+2026-12-02 17:27:46 [Case 142/168] GEN: qwen2.5-coder:14b | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 311.36s)
+2026-12-02 17:27:46   [ETA: 01:18:57 | Elapsed: 07:11:15]
+2026-12-02 17:33:48 [Case 143/168] GEN: qwen2.5-coder:14b | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 359.96s)
+2026-12-02 17:33:48   [ETA: 01:16:26 | Elapsed: 07:17:17]
+2026-12-02 17:40:25 [Case 144/168] GEN: qwen2.5-coder:14b | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 394.49s)
+2026-12-02 17:40:25   [ETA: 01:13:59 | Elapsed: 07:23:54]
+2026-12-02 17:44:23 [Case 145/168] GEN: qwen2.5-coder:14b | VAL: qwen2.5-coder:7b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 235.22s)
+2026-12-02 17:44:23   [ETA: 01:11:02 | Elapsed: 07:27:52]
+2026-12-02 17:48:40 [Case 146/168] GEN: qwen2.5-coder:14b | VAL: qwen2.5-coder:7b | LENS: technical -> PASS | Score: 85 (Loops: 1, 254.73s)
+2026-12-02 17:48:40   [ETA: 01:08:07 | Elapsed: 07:32:09]
+2026-12-02 17:52:38 [Case 147/168] GEN: qwen2.5-coder:14b | VAL: qwen2.5-coder:7b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 236.04s)
+2026-12-02 17:52:38   [ETA: 01:05:09 | Elapsed: 07:36:07]
+2026-12-02 17:52:40 
+>>> GENERATOR: qwen2.5-coder:7b
+2026-12-02 17:53:33 [Case 148/168] GEN: qwen2.5-coder:7b | VAL: dolphin3:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 53.25s)
+2026-12-02 17:53:33   [ETA: 01:01:45 | Elapsed: 07:37:02]
+2026-12-02 17:54:31 [Case 149/168] GEN: qwen2.5-coder:7b | VAL: dolphin3:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 55.21s)
+2026-12-02 17:54:31   [ETA: 00:58:24 | Elapsed: 07:38:00]
+2026-12-02 17:55:36 [Case 150/168] GEN: qwen2.5-coder:7b | VAL: dolphin3:latest | LENS: objectivity -> PASS | Score: 80 (Loops: 1, 62.96s)
+2026-12-02 17:55:36   [ETA: 00:55:05 | Elapsed: 07:39:05]
+2026-12-02 18:26:27 [Case 151/168] GEN: qwen2.5-coder:7b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: conciseness -> ERROR | Score: n/a (Loops: 1, 1848.84s)
+2026-12-02 18:26:27   [ETA: 00:55:09 | Elapsed: 08:09:56]
+2026-12-02 18:28:52 [Case 152/168] GEN: qwen2.5-coder:7b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: technical -> PASS | Score: 75 (Loops: 1, 142.69s)
+2026-12-02 18:28:52   [ETA: 00:51:49 | Elapsed: 08:12:21]
+2026-12-02 18:31:00 [Case 153/168] GEN: qwen2.5-coder:7b | VAL: huihui_ai/qwen3-abliterated:8b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 125.61s)
+2026-12-02 18:31:00   [ETA: 00:48:28 | Elapsed: 08:14:29]
+2026-12-02 18:32:08 [Case 154/168] GEN: qwen2.5-coder:7b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: conciseness -> PASS | Score: 90 (Loops: 1, 65.59s)
+2026-12-02 18:32:08   [ETA: 00:45:03 | Elapsed: 08:15:37]
+2026-12-02 18:33:34 [Case 155/168] GEN: qwen2.5-coder:7b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: technical -> PASS | Score: 78 (Loops: 1, 83.6s)
+2026-12-02 18:33:34   [ETA: 00:41:41 | Elapsed: 08:17:03]
+2026-12-02 18:41:22 [Case 156/168] GEN: qwen2.5-coder:7b | VAL: jaahas/gemma-2-9b-it-abliterated:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 6, 465.83s)
+2026-12-02 18:41:22   [ETA: 00:38:50 | Elapsed: 08:24:51]
+2026-12-02 18:42:13 [Case 157/168] GEN: qwen2.5-coder:7b | VAL: llama3.2:3b | LENS: conciseness -> PASS | Score: 80 (Loops: 1, 48.78s)
+2026-12-02 18:42:13   [ETA: 00:35:25 | Elapsed: 08:25:42]
+2026-12-02 18:43:16 [Case 158/168] GEN: qwen2.5-coder:7b | VAL: llama3.2:3b | LENS: technical -> PASS | Score: 85 (Loops: 1, 60.93s)
+2026-12-02 18:43:16   [ETA: 00:32:04 | Elapsed: 08:26:45]
+2026-12-02 18:44:08 [Case 159/168] GEN: qwen2.5-coder:7b | VAL: llama3.2:3b | LENS: objectivity -> PASS | Score: 80 (Loops: 1, 49.5s)
+2026-12-02 18:44:08   [ETA: 00:28:43 | Elapsed: 08:27:37]
+2026-12-02 18:45:16 [Case 160/168] GEN: qwen2.5-coder:7b | VAL: mistral-nemo:12b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 65.95s)
+2026-12-02 18:45:16   [ETA: 00:25:26 | Elapsed: 08:28:45]
+2026-12-02 18:46:41 [Case 161/168] GEN: qwen2.5-coder:7b | VAL: mistral-nemo:12b | LENS: technical -> PASS | Score: 85 (Loops: 1, 82.46s)
+2026-12-02 18:46:41   [ETA: 00:22:10 | Elapsed: 08:30:10]
+2026-12-02 18:48:45 [Case 162/168] GEN: qwen2.5-coder:7b | VAL: mistral-nemo:12b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 122.09s)
+2026-12-02 18:48:45   [ETA: 00:18:58 | Elapsed: 08:32:14]
+2026-12-02 18:50:58 [Case 163/168] GEN: qwen2.5-coder:7b | VAL: phi4:latest | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 129.73s)
+2026-12-02 18:50:58   [ETA: 00:15:46 | Elapsed: 08:34:27]
+2026-12-02 18:54:37 [Case 164/168] GEN: qwen2.5-coder:7b | VAL: phi4:latest | LENS: technical -> PASS | Score: 85 (Loops: 1, 216.41s)
+2026-12-02 18:54:37   [ETA: 00:12:38 | Elapsed: 08:38:06]
+2026-12-02 18:56:32 [Case 165/168] GEN: qwen2.5-coder:7b | VAL: phi4:latest | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 112.46s)
+2026-12-02 18:56:32   [ETA: 00:09:27 | Elapsed: 08:40:01]
+2026-12-02 18:57:49 [Case 166/168] GEN: qwen2.5-coder:7b | VAL: qwen2.5-coder:14b | LENS: conciseness -> PASS | Score: 85 (Loops: 1, 74.37s)
+2026-12-02 18:57:49   [ETA: 00:06:16 | Elapsed: 08:41:18]
+2026-12-02 18:59:05 [Case 167/168] GEN: qwen2.5-coder:7b | VAL: qwen2.5-coder:14b | LENS: technical -> PASS | Score: 85 (Loops: 1, 73.94s)
+2026-12-02 18:59:05   [ETA: 00:03:07 | Elapsed: 08:42:34]
+2026-12-02 19:00:24 [Case 168/168] GEN: qwen2.5-coder:7b | VAL: qwen2.5-coder:14b | LENS: objectivity -> PASS | Score: 85 (Loops: 1, 76.22s)
+2026-12-02 19:00:26 ------------------------------------------------------------
+2026-12-02 19:00:26 === BENCHMARK COMPLETE ===
+2026-12-02 19:00:26 Cases processed: 168 (skipped: 0, total: 168)
+2026-12-02 19:00:26 PASS: 166 | FAIL: 1 | ERROR: 1
+2026-12-02 19:00:26 Average score (parsed): 84 over 167 scored runs
+2026-12-02 19:00:26 Total duration: 08:43:55
+2026-12-02 19:00:26 Log file: C:\reinstall_of_xampp\htdocs\ai_engine/benchmark.log
+2026-12-02 19:00:26 ------------------------------------------------------------
+2026-12-02 19:00:26 Final VRAM purge...
